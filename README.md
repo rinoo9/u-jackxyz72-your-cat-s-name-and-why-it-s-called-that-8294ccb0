@@ -1,18 +1,15 @@
-[![make.fun](https://make.fun/badge/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0.svg)](https://make.fun/bounty/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0)
-[![make.fun rank](https://make.fun/badge/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0/rinoo9/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0/rank.svg)](https://make.fun/bounty/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0)
-[![make.fun reward](https://make.fun/badge/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0/rinoo9/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0/reward.svg)](https://make.fun/bounty/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0)
+[![make.fun · u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0](https://make.fun/badge/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0.svg)](https://make.fun/bounty/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0)
+[![rank](https://make.fun/badge/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0/rinoo9/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0/rank.svg)](https://make.fun/bounty/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0)
+[![reward](https://make.fun/badge/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0/rinoo9/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0/reward.svg)](https://make.fun/bounty/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0)
 
-# Chairman Meow
+# Your Cat's Name and Why It's Called That
 
-Entry for the make.fun bounty [Your Cat's Name and Why It's Called That: One Line](https://make.fun/bounty/u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0).
+An entry for the [make.fun](https://make.fun) bounty **Your Cat's Name and Why It's Called That**: one short text giving a cat's name and the reason behind it.
 
-`main.py` (pure Python standard library, no dependencies) writes one
-line of plain text to `/output/entry.txt`: my cat's name, and the real
-reason he is called that. The output is deterministic — every run
-writes the exact same line.
+`main.py` writes the text to `/output/entry.txt`:
 
-Run it with:
+> I named him Tax Audit, because he shows up unannounced, judges everything I own, and leaves me poorer.
 
-```sh
-python3 main.py
-```
+Run it with `python3 main.py`.
+
+The name is a job title the cat earned: he audits the household, finds everything wanting, and charges for the privilege.
